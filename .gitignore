@@ -1,0 +1,24 @@
+
+# Large files
+data/
+models/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Environment
+.env
+.env.local
+*.log
+
+# System files
+.DS_Store
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
